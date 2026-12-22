@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+logs/
+reports/*.json
+.env
+
+.env
+.venv/
+__pycache__/
+logs/
+reports/
+data/
